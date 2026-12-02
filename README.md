@@ -30,6 +30,12 @@ apt install unclutter-xfixes
 dnf install unclutter-xfixes
 ```
 
+### openSUSE
+
+```
+zypper install unclutter-xfixes
+```
+
 ### FreeBSD
 
 unclutter-xfixes is available in the FreeBSD Ports Collection as [misc/unclutter-xfixes](https://www.freshports.org/misc/unclutter-xfixes/).
